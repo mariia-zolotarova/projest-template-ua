@@ -1,0 +1,236 @@
+.footer {
+    background: #fff;
+    // padding: 40px 60px;
+    font-family: Arial, sans-serif;
+    color: #111;
+
+    &__benefits {
+        width: 100vw;
+        margin-left: calc(-50vw + 50%);
+        background: #444 url("../../assets/img/footer/bg.png") no-repeat center/cover;
+        color: #fff;
+        padding: 40px 225px;
+        text-align: left;
+        margin-bottom: 120px;
+    }
+
+    &__benefits-title {
+        font-size: 16px;
+        font-weight: 700;
+        margin-bottom: 32px;
+    }
+
+    &__benefits-list {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 90px;
+    }
+
+    &__benefit {
+        display: flex;
+        flex-direction: row;
+        gap: 20px;
+        align-items: center;
+        text-align: left;
+    }
+
+    &__benefit-icon {
+        font-size: 30px;
+        margin-bottom: 12px;
+    }
+
+    &__benefit-text {
+        font-size: 13px;
+        line-height: 1.4;
+    }
+
+    &__info {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
+    &__left {
+        &--top {
+            display: grid;
+            width: 640px;
+            grid-template-columns: repeat(3, 1fr);
+            margin-bottom: 30px;
+            gap: 140px;
+        }
+    }
+
+    &__col {
+
+        &--about {
+            width: 85px;
+        }
+
+        &--links {
+            width: 120px;
+        }
+
+        &--achievements {
+            width: 138px;
+        }
+
+        &--contact {
+
+            .footer__title {
+                font-weight: bold;
+                margin-bottom: 15px;
+            }
+        }
+    }
+
+    &__right {
+        width: 373px;
+
+        &--top {
+            width: 373px;
+        }
+
+        &--bottom {
+            width: 373px;
+        }
+    }
+
+    &__title {
+        font-size: 14px;
+        font-weight: 700;
+        margin-bottom: 10px;
+    }
+
+    &__list {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+    }
+
+    &__item {
+        margin-bottom: 8px;
+    }
+
+    &__link {
+        text-decoration: none;
+        color: #111;
+
+        &:hover {
+            color: #c2185b;
+        }
+    }
+
+    &__text {
+        font-size: 13px;
+        line-height: 1.5;
+        margin-bottom: 15px;
+    }
+
+    &__contacts {
+        display: flex;
+        flex-direction: row;
+        gap: 15px;
+        list-style: none;
+        padding: 0;
+        margin-top: 73px;
+    }
+
+    &__contacts-column {
+        display: flex;
+        flex-direction: column;
+
+        &--first {
+            width: 190px;
+            gap: 29px;
+        }
+
+        &--second {
+            width: 140px;
+            gap: 29px;
+        }
+    }
+
+    &__contact {
+        display: flex;
+        align-items: flex-start;
+        font-size: 13px;
+        line-height: 1.4;
+        list-style: none;
+    }
+
+    &__icon {
+        margin-right: 8px;
+        color: #c2185b;
+    }
+
+    &__middle {
+        display: flex;
+    }
+
+    &__shipping {
+        margin-bottom: 30px;
+        margin-right: 200px;
+        width: 640px;
+
+        .footer__title {
+            margin-bottom: 10px;
+        }
+    }
+
+    &__bottom {
+        text-align: center;
+        font-size: 12px;
+        color: #777;
+    }
+
+    @media (max-width:1400px) {
+        width: 100%;
+
+        &__info {
+            width: 100%;
+            flex-direction: column;
+            gap: 50px;
+            margin: 0;
+        }
+    }
+
+    @media (max-width:1400px) {
+        &__benefit {
+            flex-direction: column;
+            justify-content: center;
+            gap: 15px;
+        }
+    }
+
+    @media (max-width: 700px) {
+        &__top {
+            grid-template-columns: repeat(1fr, 1fr);
+            gap: 30px;
+            margin: 0;
+        }
+    }
+
+    @media (max-width: 600px) {
+        padding: 20px;
+
+        &__top {
+            grid-template-columns: 1fr;
+            gap: 20px;
+        }
+
+        &__col {
+            .footer__title {
+                font-size: 13px;
+            }
+        }
+
+        &__text,
+        &__contact {
+            font-size: 12px;
+        }
+
+        &__bottom {
+            font-size: 11px;
+        }
+    }
+}

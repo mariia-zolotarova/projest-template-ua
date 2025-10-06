@@ -1,0 +1,418 @@
+.hero {
+  padding: 40px 200px;
+  background: linear-gradient(to bottom, #E7E8E9 60%, #fff 40%);
+  width: 100vw;
+  margin-left: calc(-50vw + 50%);
+  display: flex;
+  justify-content: center;
+}
+.hero__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 80px;
+  gap: 10px;
+}
+@media (max-width: 992px) {
+  .hero__top {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+.hero__text {
+  flex: 1;
+}
+.hero__title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+.hero__subtitle {
+  font-size: 1rem;
+  color: #555;
+  margin-bottom: 30px;
+  max-width: 500px;
+}
+.hero .btn-primary {
+  display: inline-block;
+  background: #b0005a;
+  color: #fff;
+  padding: 12px 24px;
+  font-weight: 600;
+  text-decoration: none;
+}
+.hero .btn-primary:hover {
+  background: #90004a;
+}
+.hero__image img {
+  max-width: 100%;
+  height: auto;
+}
+.hero__bottom {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  height: 570px;
+  width: 100%;
+  max-width: 1290px;
+}
+@media (max-width: 992px) {
+  .hero__bottom {
+    flex-direction: column;
+  }
+}
+.hero__review {
+  flex: 1;
+  background: #fff;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.hero__review .hero__author {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 20px;
+  padding: 0px 70px 28px 70px;
+}
+.hero__review .hero__author img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+}
+.hero__review .author__name {
+  font-weight: 700;
+}
+.hero__review .author__role {
+  font-size: 0.9rem;
+  color: #777;
+}
+.hero__review .review__title {
+  font-size: 1.3rem;
+  font-weight: 700;
+  padding: 0px 70px 30px 70px;
+}
+.hero__review .review__text {
+  color: #555;
+  font-size: 0.95rem;
+  margin-bottom: 15px;
+  padding: 0px 70px 10px 70px;
+}
+.hero__discount {
+  flex: 1;
+  overflow: hidden;
+  background: url("./assets/img/home/discount-suitcase.jpg") no-repeat center/cover;
+  color: #fff;
+  position: relative;
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.hero__discount .discount__content {
+  background: rgba(0, 0, 0, 0.6);
+  padding: 40px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.hero__discount .discount__title {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+.hero__discount .discount__text {
+  margin-bottom: 25px;
+  font-size: 1rem;
+  line-height: 1.4;
+}
+.hero__discount_btn {
+  width: 176px;
+  text-align: center;
+}
+
+.travel-suitcases {
+  padding: 40px 0;
+  text-align: center;
+}
+.travel-suitcases__title {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+.travel-suitcases__subtitle {
+  font-size: 1rem;
+  color: #777;
+  margin-bottom: 40px;
+}
+.travel-suitcases__list {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+@media (max-width: 1024px) {
+  .travel-suitcases__list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 600px) {
+  .travel-suitcases__list {
+    grid-template-columns: 1fr;
+  }
+}
+.travel-suitcases__item {
+  position: relative;
+  background-size: cover;
+  background-position: center;
+  height: 600px;
+  display: flex;
+  align-items: flex-end;
+  overflow: hidden;
+}
+.travel-suitcases__item::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0));
+}
+.travel-suitcases__overlay {
+  position: relative;
+  padding: 20px;
+  text-align: left;
+  color: #fff;
+  z-index: 1;
+}
+.travel-suitcases__name {
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin: 0 30px 20px 30px;
+}
+.travel-suitcases__desc {
+  font-size: 0.95rem;
+  line-height: 1.4;
+  margin: 0 30px 44px 30px;
+}
+
+.products,
+.selected-products {
+  padding: 30px 0;
+  text-align: center;
+  background: #fff;
+}
+.products__title,
+.selected-products__title {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+.products__subtitle,
+.selected-products__subtitle {
+  font-size: 1rem;
+  color: #777;
+  margin-bottom: 40px;
+}
+.products__list,
+.selected-products__list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+}
+.products__item,
+.selected-products__item {
+  position: relative;
+  background: #fff;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+  padding: 20px;
+  transition: transform 0.3s ease;
+}
+.products__item:hover,
+.selected-products__item:hover {
+  transform: translateY(-5px);
+}
+.products__badge,
+.selected-products__badge {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background: #B92770;
+  color: #fff;
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 5px 10px;
+  border-radius: 4px;
+  text-transform: uppercase;
+}
+.products__image,
+.selected-products__image {
+  max-width: 100%;
+  height: auto;
+  margin-bottom: 15px;
+}
+.products__name,
+.selected-products__name {
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+.products__price,
+.selected-products__price {
+  font-size: 1rem;
+  color: #333;
+  margin-bottom: 15px;
+}
+.products__button,
+.selected-products__button {
+  background: #B92770;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+.products__button:hover,
+.selected-products__button:hover {
+  background: #900048;
+}
+
+.banner {
+  background: url("../../assets/img/home/banner_photo.png") center/cover no-repeat;
+  padding: 29px 100px 96px 100px;
+  color: #fff;
+}
+.banner__content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 174px;
+}
+@media (max-width: 1200px) {
+  .banner__content {
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+  }
+}
+.banner__left {
+  flex: 1;
+}
+@media (max-width: 1200px) {
+  .banner__left {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+  }
+}
+.banner__right {
+  flex: 1;
+}
+@media (max-width: 1200px) {
+  .banner__right {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+  }
+}
+.banner__discount {
+  font-size: 223px;
+  font-weight: 900;
+  margin: 0 0 -10px;
+}
+@media (max-width: 1200px) {
+  .banner__discount {
+    font-size: 123px;
+    font-weight: 700;
+  }
+}
+.banner__text {
+  font-size: 16px;
+  opacity: 0.9;
+}
+.banner__title {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+.banner__desc {
+  font-size: 16px;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+.banner__btn {
+  display: inline-block;
+  background: #B92770;
+  color: #fff;
+  padding: 12px 24px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background 0.3s ease;
+}
+.banner__btn:hover {
+  background: #b0005a;
+}
+
+.testimonials {
+  padding: 40px 0;
+  text-align: center;
+  background: #fff;
+}
+.testimonials__title {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+.testimonials__subtitle {
+  font-size: 1rem;
+  color: #777;
+  margin-bottom: 40px;
+}
+.testimonials__list {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+.testimonials__item {
+  background: #fff;
+  box-shadow: 20px 20px 30px rgba(0, 0, 0, 0.2);
+  padding: 30px 20px;
+  max-width: 320px;
+  flex: 1;
+  transition: transform 0.3s;
+}
+.testimonials__item:hover {
+  transform: translateY(-5px);
+}
+.testimonials__photo {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 20px;
+}
+.testimonials__text {
+  font-size: 0.95rem;
+  color: #555;
+  margin-bottom: 20px;
+}
+.testimonials__author {
+  font-weight: 600;
+  color: #B92770;
+}
+.testimonials__author .testimonials__name {
+  font-weight: 700;
+}
+.testimonials__author .testimonials__location {
+  font-weight: 400;
+}
+
+/*# sourceMappingURL=home.css.map */
